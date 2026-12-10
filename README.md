@@ -339,7 +339,7 @@ Base directory 모델 기준으로는 Random Forest가 가격 차이가 가장 �
 
 ### 팀원별 스트림릿사이트 
 
-권일구 streamlit = https://ugasungsi-krvzfvfdyxmp8we7nuc2xv.streamlit.app/
+권일구 streamlit = https://ugasungsi-tfvgisywq2n7rapp3ebce2r.streamlit.app/
 
 주홍돈 streamlit = https://ugasungsi-fhdswvzqy4lnvcjvghbiew.streamlit.app/
 
