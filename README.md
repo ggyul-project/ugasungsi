@@ -335,5 +335,14 @@ Base directory 모델 기준으로는 Random Forest가 가격 차이가 가장 �
 | LightGBM | 1,196.61 | 605.82 | -590.79 (-49.4%) | 50.6% | 2,179.7 | 2,006.1 | -173.7 (-8.0%) | 95.1% |
 | Random Forest | 1,196.61 | 828.65 | -367.95 (-30.7%) | 59.4% | 2,179.7 | 2,029.7 | -150.0 (-6.9%) | 97.4% |
 
+| 팀원별 스트림릿사이트 |
+권일구 streamlit = https://ugasungsi-krvzfvfdyxmp8we7nuc2xv.streamlit.app/
+
+주홍돈 streamlit = https://ugasungsi-fhdswvzqy4lnvcjvghbiew.streamlit.app/
+
+황용현 streamlit = 
+
+박효주 streamlit = https://ugasungsi.streamlit.app/
+
 실제값과 비교하면 Random Forest가 거래량과 가격 모두 가장 근접했습니다. 세 모델 모두 가격보다 거래량을 크게 낮게 예측했으며, 거래량 과소예측이 전체 오차의 주요 원인입니다.
 
